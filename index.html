@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather-app</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mainbox">
+        <img src="/images/drizzle.jpg" alt="drizzle image">
+        <h1>Weather</h1>
+        <h2>Forecast</h2>
+        <button>Start</button>
+    </div>
+    <div class="mainbox">
+        <div class="searchbox">
+            <input type="text" placeholder="Enter your city" id="inputfield">
+            <img src="/images/search.png" alt="search icon" id="searchIcon">
+        </div>
+
+        <div class="iconbox">
+            <img src="/images/clear.jpg" alt="clear weather" id="icon">
+            <p>discription</p>
+        </div>
+        
+        <div class="tempbox">
+            <h1 id="temp">0°C</h1>
+            <h3 id="city">New York</h3>
+        </div>
+
+        <div class="extraDetails">
+            <img src="/images/wind.cms" alt="wind image" id="windIcon">
+            <div class="windData">
+                <p id="windSpeed">0km/hr</p>
+                <p>wind</p>
+            </div>
+
+            <img src="/images/humidity.avif" alt="humidity image" id="humidityIcon">
+            <div class="humidityData">
+                <p id="humiditytyper">0%</p>
+                <p>humidity</p>
+            </div>
+        </div>
+    </div>
+    <div class="mainbox">
+        <h1>404</h1>
+        <p>OOPS! City not found</p>
+        <p id="info">The city you are looking for does not exist, you have done some typing mistake learn how to type first!</p>
+        <button>Go Home</button>
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
